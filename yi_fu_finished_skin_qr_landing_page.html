@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YiFu · Finished Skin — Body Dressing in Time and Space</title>
+  <meta name="description" content="A poetic score by 黃天寶 (Ix Wong). Two mirrored workshops, each a complete skin." />
+  <style>
+    /* A11Y/UX IMPROVEMENT: Add :focus-visible styles for keyboard users and ensure color contrast meets WCAG (e.g., outline on .btn and links). Also add a @media (prefers-reduced-motion: reduce) block to disable smooth scrolling and fade animations for motion‑sensitive users. */
+    :root{
+      --bg:#0e0e10;           /* page background */
+      --fg:#f4f2ee;           /* main text */
+      --muted:#c9c5bf;        /* secondary text */
+      --accent:#bfa27e;       /* warm accent */
+      --accent2:#9aa7ff;      /* cool accent */
+      --soft:#f2efe9;         /* soft paper */
+      --fade: .9s cubic-bezier(.2,.7,.2,1);
+      --max: 820px;
+    }
+    html,body{height:100%;}
+    html{scroll-behavior:smooth;}
+    body{
+      margin:0; color:var(--fg); background:var(--bg);
+      font: 500 18px/1.65 ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      letter-spacing:.2px;
+    }
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 22px;}
+    h1,h2,h3{font-weight:700; line-height:1.25; margin:.2em 0 .4em}
+    h1{font-size: clamp(28px, 5vw, 40px);} 
+    h2{font-size: clamp(22px, 4vw, 30px);} 
+    h3{font-size: clamp(18px, 3vw, 22px);} 
+    p{margin:.6em 0}
+    em{color:var(--muted)}
+    .muted{color:var(--muted)}
+
+    /* Intro */
+    header{
+      /* PERF NOTE: The two large radial-gradients are visually lovely but can be GPU‑heavy on low‑end devices. Consider smaller radii, a static image fallback, or reducing alpha/size to avoid paint cost. */
+      position:relative;
+      padding: 12vh 0 6vh;
+      background:
+        radial-gradient(1200px 600px at 50% -10%, rgba(191,162,126,.15), transparent 60%),
+        radial-gradient(900px 600px at 50% 110%, rgba(154,167,255,.10), transparent 60%);
+      overflow:hidden;
+    }
+    .fade{opacity:0; transform:translateY(8px); transition:opacity var(--fade), transform var(--fade);}
+    .fade.show{opacity:1; transform:none}
+
+    /* Soft buttons */
+    .btns{display:flex; gap:12px; flex-wrap:wrap; margin-top:22px}
+    .btn{
+      text-decoration:none; color:#0f0f10; background:var(--soft);
+      padding:12px 16px; border-radius:14px; display:inline-flex; align-items:center; gap:10px;
+      border:1px solid rgba(0,0,0,.06);
+      transition: transform .14s ease, background .2s ease;
+    }
+    .btn:hover{transform:translateY(-1px)}
+    .chip{display:inline-block; padding:.2em .6em; border-radius:999px; font-size:.85em; background:rgba(255,255,255,.12); color:var(--fg);}
+
+    /* Sections */
+    section{position:relative; padding:10vh 0 8vh;}
+    section .wrap{position:relative}
+    .day1{background: radial-gradient(900px 700px at 50% -20%, rgba(191,162,126,.15), transparent 60%);} /* warm */
+    .day2{background: radial-gradient(900px 700px at 50% -20%, rgba(154,167,255,.14), transparent 60%);} /* cool */
+
+    .block{margin:22px 0; padding:18px 18px; border-left:3px solid rgba(255,255,255,.16); background:rgba(255,255,255,.02); border-radius:12px}
+    .quote{font-style:italic; color:var(--muted)}
+
+    .divider{height:1px; background:linear-gradient(90deg, transparent, rgba(255,255,255,.22), transparent); margin:32px 0}
+
+    /* Footer */
+    footer{padding:7vh 0 12vh; color:var(--muted);}
+    footer .dot{width:8px; height:8px; background:radial-gradient(circle at 40% 35%, #fff, rgba(255,255,255,.08)); border-radius:999px; margin:22px auto 0}
+
+    /* Small screens nicety */
+    @media (max-width:520px){ body{font-size:16px} }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap fade" data-reveal>
+      <h1>YiFu · Finished Skin — Body Dressing in Time and Space</h1>
+      <p class="muted">A poetic score by 黃天寶 (Ix Wong)</p>
+      <div class="block">
+        <p class="quote">This is not a manual. It is what has already happened, or might still happen. Each line is a breath. Each scroll, a layer of skin.</p>
+        <p>You may read slowly, as if touching the air. Two workshops mirror each other — each complete on its own, together forming one living body of softness and resonance.</p>
+      </div>
+      <!-- A11Y/SEMANTICS: Wrap these section links in a <nav aria-label="Workshop sections">. Consider adding a "skip to content" link and using aria-current="page" when the target section is in view. -->
+      <div class="btns">
+        <a class="btn" href="#day1" aria-label="Jump to Day 1">🜃 Day 1 — Softness · Pain · Becoming</a>
+        <a class="btn" href="#day2" aria-label="Jump to Day 2">🜂 Day 2 — Hardness · Resonance · Becoming Light</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- DAY 1 -->
+  <section id="day1" class="day1">
+    <div class="wrap fade" data-reveal>
+      <h2>Day 1 — Softness · Pain · Becoming</h2>
+      <p><em>(Root → Sacral → Solar Plexus → Heart)</em></p>
+
+      <p>We begin in softness — pillows and beanbags gathered in a small island of breath. We talk about pain — not to solve it, but to listen to its texture. Pain becomes a way of seeing.</p>
+      <p><strong>I AM</strong> — weight travels downward, the earth dresses the body in gravity.</p>
+      <p><strong>I FEEL</strong> — body melts, stretching and staying at the edge of sensation. Breath turns pain into a teacher.</p>
+      <p><strong>I DO</strong> — movement rises. Shapes morph, gestures spark. Action glows like a small sun inside the ribs.</p>
+      <p><strong>I LOVE</strong> — we meet each other through attention. Dress one another with gaze, not fabric. Imprint without touching. Invisible garments float between us.</p>
+
+      <div class="divider"></div>
+
+      <h3>Duet — Inhabiting the Husk</h3>
+      <p>One forms a shape, still and full. Slowly leaves — a body-husk remains in air. The partner steps in, entering, dressing, inhabiting the invisible home. Carry the home, morph it, leave again. New partners, new husks, new echoes. Finally, more than one body shares one husk — learning how to co-live inside another’s trace.</p>
+
+      <div class="divider"></div>
+
+      <h3>Wired Shirts Ritual I</h3>
+      <p>Three wired shirts rest close to the floor. <strong>Root – I AM</strong> · <strong>Sacral – I FEEL</strong> · <strong>Solar Plexus – I DO</strong>. Bodies lift, play, breathe through them — grounded yet porous, soft yet brave. The day folds shut with the whisper: <em>I LOVE</em>.</p>
+
+      <p class="muted" style="margin-top:28px">A mirrored workshop continues from the Heart upward — exploring expression, resonance, and knowing.</p>
+      <p><a class="btn" href="#day2">Enter Day 2</a></p>
+    </div>
+  </section>
+
+  <!-- PROGRESSIVE ENHANCEMENT: Provide a <noscript> notice with direct links to #day1 and #day2 so the page remains usable without JS/IntersectionObserver. Also consider adding <main> to wrap primary content for landmarks. -->
+
+  <!-- DAY 2 -->
+  <section id="day2" class="day2">
+    <div class="wrap fade" data-reveal>
+      <h2>Day 2 — Hardness · Resonance · Becoming Light</h2>
+      <p><em>(Heart → Throat → Third Eye → Crown)</em></p>
+
+      <p>We begin again — soft nest at the centre, but now surrounded by structure, edge, and sound. Silence of yesterday echoes through the air.</p>
+      <p><strong>I LOVE</strong> — breathe through the chest, softness meeting hardness.</p>
+      <p><strong>I SPEAK</strong> — let the body sound. Weight strikes the floor, wall, object — movement becomes voice, voice becomes space.</p>
+      <p><strong>I SEE</strong> — eyes open to everything. Perception widens beyond the self; awareness becomes fabric.</p>
+      <p><strong>I KNOW</strong> — stillness gathers at the crown. The body lifts and dissolves. Knowledge arrives as quiet light.</p>
+
+      <div class="divider"></div>
+
+      <h3>Group — Co‑Living Husk</h3>
+      <p>Several bodies enter one shared husk, inhabiting a trace left behind by others. They negotiate its invisible boundary, sharing breath, adjusting shape, listening. The room breathes as one layered organism.</p>
+
+      <div class="divider"></div>
+
+      <h3>Wired Shirts Ritual II</h3>
+      <p>The shirts return — <strong>Heart – I LOVE</strong> · <strong>Throat – I SPEAK</strong> · <strong>Third Eye – I SEE</strong> · <strong>Crown – I KNOW</strong>. They sway, suspended between us. Bodies move among them — carrying, resisting, releasing — each gesture a home that opens and disappears.</p>
+
+      <p class="muted" style="margin-top:28px">A mirrored workshop journeys from Root to Heart — grounding, feeling, doing, loving.</p>
+      <p><a class="btn" href="#day1">Return to Day 1</a></p>
+    </div>
+  </section>
+
+  <!-- AFTERWORD -->
+  <section>
+    <div class="wrap fade" data-reveal>
+      <div class="block">
+        <p>Each day is a skin. Alone, it breathes. Together, they form a body — softness and hardness, root and crown, I AM and I KNOW, meeting always at the heart.</p>
+        <p><em>I AM · I FEEL · I DO · I LOVE · I SPEAK · I SEE · I KNOW</em></p>
+        <div class="divider"></div>
+        <p class="quote">This poem ends where your next breath begins.</p>
+      </div>
+      <footer class="wrap" style="padding:0">
+        <p class="muted">Poetic text co‑woven by 黃天寶 (Ix Wong) and ChatGPT — an ongoing dialogue between body, breath, and digital presence.</p>
+        <p class="muted">Created for the Miao Dance Residency, 2025</p>
+        <div class="dot" aria-hidden="true"></div>
+      </footer>
+    </div>
+  </section>
+
+  <script>
+    // A11Y/PERF: Respect reduced motion; skip reveals & smooth scroll when user prefers less motion.
+    const prefersReduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduce) { document.documentElement.style.scrollBehavior = 'auto'; }
+
+    // Simple reveal-on-scroll for gentle fade-ins
+    const els = document.querySelectorAll('[data-reveal]');
+    const io = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+    }, {threshold:.12});
+    els.forEach(el=>io.observe(el));
+  </script>
+</body>
+</html>
